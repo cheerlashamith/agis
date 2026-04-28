@@ -1,0 +1,15 @@
+{
+  "name": "Remix: Aegis Flow: Crisis \u0026 Supply Chain Platform",
+  "description": "An integrated AI-powered system for rapid hospitality crisis response and resilient global logistics coordination with real-time detection and predictive rerouting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI-powered anomaly detection",
+    "Real-time logistics monitoring",
+    "Emergency response coordination",
+    "Predictive supply chain analytics"
+  ]
+}
